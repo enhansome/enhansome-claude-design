@@ -16,10 +16,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1596,
+            "open_issues": 1599,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202211,
+            "stars": 202771,
             "topics": [
               "agent-skills"
             ]
@@ -39,10 +39,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-16T14:22:50Z",
-            "open_issues": 1596,
+            "open_issues": 1599,
             "owner": "anthropics",
             "repo": "skills",
-            "stars": 202211,
+            "stars": 202771,
             "topics": [
               "agent-skills"
             ]
@@ -62,10 +62,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-20T22:16:45Z",
-            "open_issues": 397,
+            "open_issues": 401,
             "owner": "anthropics",
             "repo": "claude-cookbooks",
-            "stars": 55413,
+            "stars": 55458,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:22.742Z"
@@ -83,10 +83,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-20T22:16:45Z",
-            "open_issues": 397,
+            "open_issues": 401,
             "owner": "anthropics",
             "repo": "claude-cookbooks",
-            "stars": 55413,
+            "stars": 55458,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:22.742Z"
@@ -112,10 +112,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-10-28T15:45:40Z",
-                "open_issues": 305,
+                "open_issues": 304,
                 "owner": "VoltAgent",
                 "repo": "awesome-design-md",
-                "stars": 129737,
+                "stars": 129986,
                 "topics": [
                   "awesome-list",
                   "design-md",
@@ -143,10 +143,10 @@
                 "language": "TypeScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-18T02:55:33Z",
-                "open_issues": 48,
+                "open_issues": 50,
                 "owner": "google-labs-code",
                 "repo": "design.md",
-                "stars": 29208,
+                "stars": 29234,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -167,7 +167,7 @@
                 "open_issues": 1,
                 "owner": "VoltAgent",
                 "repo": "awesome-claude-design",
-                "stars": 4732,
+                "stars": 4744,
                 "topics": [
                   "claude-code",
                   "claude-design",
@@ -215,7 +215,7 @@
                 "open_issues": 1943,
                 "owner": "ComposioHQ",
                 "repo": "awesome-claude-skills",
-                "stars": 80569,
+                "stars": 80712,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -250,11 +250,11 @@
                 "id": 969302809,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T15:05:29Z",
-                "open_issues": 1339,
+                "last_commit": "2026-11-30T21:05:50Z",
+                "open_issues": 1372,
                 "owner": "hesreallyhim",
                 "repo": "awesome-claude-code",
-                "stars": 59037,
+                "stars": 59114,
                 "topics": [
                   "agent-skills",
                   "agentic-code",
@@ -291,11 +291,11 @@
                 "id": 1134426800,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:45:29Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-30T12:54:36Z",
+                "open_issues": 10,
                 "owner": "sickn33",
                 "repo": "agentic-awesome-skills",
-                "stars": 50550,
+                "stars": 50610,
                 "topics": [
                   "agent-skills",
                   "agentic-skills",
@@ -334,10 +334,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-04-28T19:30:24Z",
-                "open_issues": 972,
+                "open_issues": 975,
                 "owner": "travisvn",
                 "repo": "awesome-claude-skills",
-                "stars": 15974,
+                "stars": 15984,
                 "topics": [
                   "agentic-coding",
                   "anthropic",
@@ -367,10 +367,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-02T12:16:33Z",
-                "open_issues": 491,
+                "open_issues": 526,
                 "owner": "BehiSecc",
                 "repo": "awesome-claude-skills",
-                "stars": 10499,
+                "stars": 10507,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -387,11 +387,11 @@
                 "id": 1124920990,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-24T15:33:44Z",
-                "open_issues": 342,
+                "last_commit": "2026-11-30T01:17:59Z",
+                "open_issues": 350,
                 "owner": "heilcheng",
                 "repo": "awesome-agent-skills",
-                "stars": 6444,
+                "stars": 6447,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -426,7 +426,7 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-05-12T07:18:34Z",
-                "open_issues": 473,
+                "open_issues": 485,
                 "owner": "rohitg00",
                 "repo": "awesome-claude-code-toolkit",
                 "stars": 2877,
@@ -453,11 +453,11 @@
                 "id": 1086692156,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-29T16:59:45Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T07:31:49Z",
+                "open_issues": 9,
                 "owner": "quemsah",
                 "repo": "awesome-claude-plugins",
-                "stars": 1688,
+                "stars": 1702,
                 "topics": [
                   "awesome-list",
                   "claude-code",
@@ -480,11 +480,11 @@
                 "id": 1019011969,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-24T16:08:15Z",
-                "open_issues": 866,
+                "last_commit": "2026-11-30T12:31:51Z",
+                "open_issues": 878,
                 "owner": "jqueryscript",
                 "repo": "awesome-claude-code",
-                "stars": 560,
+                "stars": 562,
                 "topics": [
                   "awesome-list",
                   "awesome-lists",
@@ -516,7 +516,7 @@
                 "open_issues": 7,
                 "owner": "bergside",
                 "repo": "design-md-chrome",
-                "stars": 3229,
+                "stars": 3233,
                 "topics": [
                   "ai",
                   "chrome",
@@ -548,11 +548,11 @@
                 "id": 1203405919,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:41:52Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-30T05:34:42Z",
+                "open_issues": 27,
                 "owner": "bitjaru",
                 "repo": "styleseed",
-                "stars": 1073,
+                "stars": 1075,
                 "topics": [
                   "agent-skills",
                   "ai-coding",
@@ -675,10 +675,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-20T22:16:45Z",
-                "open_issues": 397,
+                "open_issues": 401,
                 "owner": "anthropics",
                 "repo": "claude-cookbooks",
-                "stars": 55413,
+                "stars": 55458,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -702,11 +702,11 @@
                 "id": 1106996539,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T22:04:38Z",
-                "open_issues": 88,
+                "last_commit": "2026-11-30T07:04:38Z",
+                "open_issues": 89,
                 "owner": "nextlevelbuilder",
                 "repo": "ui-ux-pro-max-skill",
-                "stars": 155849,
+                "stars": 156340,
                 "topics": [
                   "ai-skills",
                   "antigravity",
@@ -744,10 +744,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-29T12:06:43Z",
-                "open_issues": 2,
+                "open_issues": 14,
                 "owner": "VoltAgent",
                 "repo": "awesome-agent-skills",
-                "stars": 37634,
+                "stars": 37668,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -777,11 +777,11 @@
                 "id": 1079084637,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T05:11:12Z",
-                "open_issues": 6,
+                "last_commit": "2026-11-30T05:15:01Z",
+                "open_issues": 5,
                 "owner": "alirezarezvani",
                 "repo": "claude-skills",
-                "stars": 30641,
+                "stars": 30709,
                 "topics": [
                   "agent-plugins",
                   "agent-skills",
@@ -823,7 +823,7 @@
                 "open_issues": 74,
                 "owner": "superdesigndev",
                 "repo": "superdesign",
-                "stars": 7657,
+                "stars": 7658,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -844,7 +844,7 @@
                 "open_issues": 10,
                 "owner": "Owl-Listener",
                 "repo": "designer-skills",
-                "stars": 3541,
+                "stars": 3556,
                 "topics": [
                   "agentic",
                   "agentic-ai",
@@ -872,11 +872,11 @@
                 "id": 1081140442,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:52:45Z",
+                "last_commit": "2026-11-30T09:34:04Z",
                 "open_issues": 11,
                 "owner": "daymade",
                 "repo": "claude-code-skills",
-                "stars": 1553,
+                "stars": 1556,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -897,7 +897,7 @@
                 "open_issues": 0,
                 "owner": "abhishekray07",
                 "repo": "claude-md-templates",
-                "stars": 345,
+                "stars": 347,
                 "topics": [
                   "claude-code",
                   "claudemd"
@@ -1046,10 +1046,10 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2026-11-16T14:22:50Z",
-                "open_issues": 1596,
+                "open_issues": 1599,
                 "owner": "anthropics",
                 "repo": "skills",
-                "stars": 202211,
+                "stars": 202771,
                 "topics": [
                   "agent-skills"
                 ]
@@ -1069,10 +1069,10 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-20T22:16:45Z",
-                "open_issues": 397,
+                "open_issues": 401,
                 "owner": "anthropics",
                 "repo": "claude-cookbooks",
-                "stars": 55413,
+                "stars": 55458,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1100,7 +1100,7 @@
                 "open_issues": 38,
                 "owner": "Leonxlnx",
                 "repo": "taste-skill",
-                "stars": 122949,
+                "stars": 123580,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1133,7 +1133,7 @@
                 "open_issues": 1943,
                 "owner": "ComposioHQ",
                 "repo": "awesome-claude-skills",
-                "stars": 80569,
+                "stars": 80712,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1172,7 +1172,7 @@
                 "open_issues": 8,
                 "owner": "Dammyjay93",
                 "repo": "interface-design",
-                "stars": 6053,
+                "stars": 6062,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1193,7 +1193,7 @@
                 "open_issues": 31,
                 "owner": "coleam00",
                 "repo": "excalidraw-diagram-skill",
-                "stars": 5366,
+                "stars": 5370,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1214,7 +1214,7 @@
                 "open_issues": 10,
                 "owner": "OneRedOak",
                 "repo": "claude-code-workflows",
-                "stars": 3927,
+                "stars": 3924,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1235,7 +1235,7 @@
                 "open_issues": 10,
                 "owner": "Owl-Listener",
                 "repo": "designer-skills",
-                "stars": 3541,
+                "stars": 3556,
                 "topics": [
                   "agentic",
                   "agentic-ai",
@@ -1275,10 +1275,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-29T12:06:43Z",
-            "open_issues": 2,
+            "open_issues": 14,
             "owner": "VoltAgent",
             "repo": "awesome-agent-skills",
-            "stars": 37634,
+            "stars": 37668,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -1309,10 +1309,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1340,10 +1340,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1371,10 +1371,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1402,10 +1402,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1433,10 +1433,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1464,10 +1464,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -1521,7 +1521,7 @@
                 "open_issues": 38,
                 "owner": "Leonxlnx",
                 "repo": "taste-skill",
-                "stars": 122949,
+                "stars": 123580,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1554,7 +1554,7 @@
                 "open_issues": 1943,
                 "owner": "ComposioHQ",
                 "repo": "awesome-claude-skills",
-                "stars": 80569,
+                "stars": 80712,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -1593,7 +1593,7 @@
                 "open_issues": 8,
                 "owner": "Dammyjay93",
                 "repo": "interface-design",
-                "stars": 6053,
+                "stars": 6062,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1614,7 +1614,7 @@
                 "open_issues": 31,
                 "owner": "coleam00",
                 "repo": "excalidraw-diagram-skill",
-                "stars": 5366,
+                "stars": 5370,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1635,7 +1635,7 @@
                 "open_issues": 10,
                 "owner": "OneRedOak",
                 "repo": "claude-code-workflows",
-                "stars": 3927,
+                "stars": 3924,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1656,7 +1656,7 @@
                 "open_issues": 10,
                 "owner": "Owl-Listener",
                 "repo": "designer-skills",
-                "stars": 3541,
+                "stars": 3556,
                 "topics": [
                   "agentic",
                   "agentic-ai",
@@ -1699,7 +1699,7 @@
             "open_issues": 74,
             "owner": "superdesigndev",
             "repo": "superdesign",
-            "stars": 7657,
+            "stars": 7658,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:22.742Z"
@@ -1741,7 +1741,7 @@
             "open_issues": 10,
             "owner": "Owl-Listener",
             "repo": "designer-skills",
-            "stars": 3541,
+            "stars": 3556,
             "topics": [
               "agentic",
               "agentic-ai",
@@ -1801,7 +1801,7 @@
             "open_issues": 1,
             "owner": "VoltAgent",
             "repo": "awesome-claude-design",
-            "stars": 4732,
+            "stars": 4744,
             "topics": [
               "claude-code",
               "claude-design",
@@ -1825,10 +1825,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-10-28T15:45:40Z",
-            "open_issues": 305,
+            "open_issues": 304,
             "owner": "VoltAgent",
             "repo": "awesome-design-md",
-            "stars": 129737,
+            "stars": 129986,
             "topics": [
               "awesome-list",
               "design-md",
@@ -1856,10 +1856,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-29T12:06:43Z",
-            "open_issues": 2,
+            "open_issues": 14,
             "owner": "VoltAgent",
             "repo": "awesome-agent-skills",
-            "stars": 37634,
+            "stars": 37668,
             "topics": [
               "agent-skills",
               "ai-agents",
@@ -1926,11 +1926,11 @@
             "id": 1106996539,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:04:38Z",
-            "open_issues": 88,
+            "last_commit": "2026-11-30T07:04:38Z",
+            "open_issues": 89,
             "owner": "nextlevelbuilder",
             "repo": "ui-ux-pro-max-skill",
-            "stars": 155849,
+            "stars": 156340,
             "topics": [
               "ai-skills",
               "antigravity",
@@ -1967,11 +1967,11 @@
             "id": 1079084637,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T05:11:12Z",
-            "open_issues": 6,
+            "last_commit": "2026-11-30T05:15:01Z",
+            "open_issues": 5,
             "owner": "alirezarezvani",
             "repo": "claude-skills",
-            "stars": 30641,
+            "stars": 30709,
             "topics": [
               "agent-plugins",
               "agent-skills",
@@ -2009,11 +2009,11 @@
             "id": 1081140442,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T16:52:45Z",
+            "last_commit": "2026-11-30T09:34:04Z",
             "open_issues": 11,
             "owner": "daymade",
             "repo": "claude-code-skills",
-            "stars": 1553,
+            "stars": 1556,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:22.742Z"
@@ -2034,7 +2034,7 @@
             "open_issues": 0,
             "owner": "abhishekray07",
             "repo": "claude-md-templates",
-            "stars": 345,
+            "stars": 347,
             "topics": [
               "claude-code",
               "claudemd"
@@ -2084,10 +2084,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-20T22:16:45Z",
-            "open_issues": 397,
+            "open_issues": 401,
             "owner": "anthropics",
             "repo": "claude-cookbooks",
-            "stars": 55413,
+            "stars": 55458,
             "topics": []
           },
           "first_seen": "2026-08-28T20:20:22.742Z"
@@ -2126,7 +2126,7 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-05-12T07:18:34Z",
-            "open_issues": 473,
+            "open_issues": 485,
             "owner": "rohitg00",
             "repo": "awesome-claude-code-toolkit",
             "stars": 2877,
@@ -2154,10 +2154,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-06-02T09:43:09Z",
-            "open_issues": 46,
+            "open_issues": 47,
             "owner": "rohitg00",
             "repo": "skillkit",
-            "stars": 1590,
+            "stars": 1591,
             "topics": [
               "agent-skills",
               "agentskills",
@@ -2184,11 +2184,11 @@
             "id": 969302809,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T15:05:29Z",
-            "open_issues": 1339,
+            "last_commit": "2026-11-30T21:05:50Z",
+            "open_issues": 1372,
             "owner": "hesreallyhim",
             "repo": "awesome-claude-code",
-            "stars": 59037,
+            "stars": 59114,
             "topics": [
               "agent-skills",
               "agentic-code",
@@ -2218,7 +2218,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:07:29.764Z",
+    "last_updated": "2026-11-30T21:38:06.990Z",
     "original_repository_info": {
       "archived": false,
       "description": "Claude Design DESIGN.md prompts by aesthetic family, remix recipes, skills, video teardowns, X signal, honest community takes.",
@@ -2230,7 +2230,7 @@
       "open_issues": 8,
       "owner": "rohitg00",
       "repo": "awesome-claude-design",
-      "stars": 1251,
+      "stars": 1252,
       "topics": [
         "ai-design",
         "anthropic",
